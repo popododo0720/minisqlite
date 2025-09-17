@@ -1,0 +1,15 @@
+[package]
+name = "cli"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "mini-sqlite"
+path = "src/main.rs"
+
+[dependencies]
+core = { path = "../core" }
+storage = { path = "../storage" }
+btree = { path = "../btree" }
+schema = { path = "../schema" }
+parser = { path = "../parser" }

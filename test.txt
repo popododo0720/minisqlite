@@ -1,0 +1,17 @@
+CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT NOT NULL, department TEXT, salary INTEGER);
+
+CREATE TABLE departments (dept_id INTEGER PRIMARY KEY, dept_name TEXT NOT NULL, budget INTEGER);
+
+.tables
+
+INSERT INTO employees VALUES (1, 'Alice Johnson', 'Engineering', 75000);
+INSERT INTO employees VALUES (2, 'Bob Smith', 'Marketing', 65000);
+INSERT INTO employees VALUES (3, 'Carol Davis', 'Engineering', 80000);
+INSERT INTO employees VALUES (4, 'David Wilson', 'Sales', 70000);
+
+INSERT INTO departments VALUES (1, 'Engineering Department', 500000);
+INSERT INTO departments VALUES (2, 'Marketing Department', 300000);
+INSERT INTO departments VALUES (3, 'Sales Department', 400000);
+
+SELECT * FROM employees;
+SELECT * FROM departments;
