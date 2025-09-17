@@ -1,0 +1,1 @@
+make db like sqlite practice in rust
